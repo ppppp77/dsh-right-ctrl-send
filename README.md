@@ -18,7 +18,7 @@ press **Enter** to insert a newline.
 
 ## Compatibility
 
-Version 2.0.0 targets DSH 0.3.x (`engines.dsh: ^0.3.0-rc.4`). It uses the
+Version 2.1.0 targets DSH 0.4.x (`engines.dsh: ^0.4.0-rc.1`). It uses the
 composer's `data-composer-card` / `data-composer-input` markers, tracks the
 physical right Ctrl key, lets that Ctrl+Enter chord reach DSH's own submit
 path, and maps other Enter presses to DSH's native Shift+Enter newline gesture.

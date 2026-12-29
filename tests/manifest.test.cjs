@@ -7,10 +7,10 @@ const { pathToFileURL } = require("node:url");
 const root = path.join(__dirname, "..");
 const manifest = JSON.parse(fs.readFileSync(path.join(root, "package.json"), "utf8"));
 
-test("manifest targets the running DSH 0.3 release line", () => {
+test("manifest targets the running DSH 0.4 release line", () => {
   assert.equal(manifest.name, "dsh-right-ctrl-send");
-  assert.equal(manifest.version, "2.0.0");
-  assert.equal(manifest.engines.dsh, "^0.3.0-rc.4");
+  assert.equal(manifest.version, "2.1.0");
+  assert.equal(manifest.engines.dsh, "^0.4.0-rc.1");
   assert.equal(manifest.peerDependencies, undefined);
 });
 

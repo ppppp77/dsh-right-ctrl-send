@@ -15,7 +15,7 @@
 
 ## 兼容性
 
-2.0.0 版面向 DSH 0.3.x（`engines.dsh: ^0.3.0-rc.4`）。插件使用输入框的
+2.1.0 版面向 DSH 0.4.x（`engines.dsh: ^0.4.0-rc.1`）。插件使用输入框的
 `data-composer-card` / `data-composer-input` 标记，识别物理右 Ctrl 键：只让
 右 Ctrl+Enter 组合键进入 DSH 自己的提交路径，并把其他回车按键交给 DSH 原生
 的 Shift+Enter 换行路径。是否允许发送、忙碌时立即发送还是排队，仍由 DSH 自己
